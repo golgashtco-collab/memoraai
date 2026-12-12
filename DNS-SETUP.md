@@ -5,13 +5,71 @@
 
 ---
 
-## ۰) اول لینک نهایی سایت را بردارید
+## ۰) وضعیت فعلی (میزبانی رایگان GitHub Pages — فعال)
 
-- دکمه‌ی **Run** بالای چت → پیش‌نمایش خصوصی: `SLUG--preview.freemilk.app`
-- **Project Details → Publish** → لینک عمومی: `SLUG.freemilk.app`
+- سایت همین حالا روی آدرس رایگان بالا است:
+  `https://golgashtco-collab.github.io/`
+- کد در مخزن عمومی `golgashtco-collab/golgashtco-collab.github.io` است و هر پوش خودکار منتشر می‌شود.
+- فایل `CNAME` فعلاً برداشته شده تا لینک `github.io` کار کند؛ بعد از ست‌شدن DNS، با یک خط
+  `memoraai.ir` را برمی‌گردانیم تا دامنه به همین سایت وصل شود.
+- اگر می‌خواهی انتشار روی FreeMilk هم بماند: `https://jumbobag-xs2x--preview.freemilk.app`
 
-`SLUG` نام پروژه است (احتمالاً `jumbo-bag`). همان مقداری را که در مرورگر می‌بینید، در رکوردهای زیر
-به‌جای `SLUG` بگذارید.
+### رکوردهای DNS لازم برای GitHub Pages
+
+| Type | Name | Value |
+|------|------|-------|
+| A | `@` | `185.199.108.153` |
+| A | `@` | `185.199.109.153` |
+| A | `@` | `185.199.110.153` |
+| A | `@` | `185.199.111.153` |
+| CNAME | `www` | `golgashtco-collab.github.io` |
+
+پنل nic.ir فقط نیم‌سرور (NS) را عوض می‌کند و این رکوردها را ندارد؛ پس NS دامنه باید به یک سرویس DNS
+رایگان وصل شود (Cloudflare یا پنل هاست فعلی). رکوردها همان‌جا وارد می‌شوند.
+
+---
+
+## ۰٫۱) لینک‌های قدیمی FreeMilk
+
+- پیش‌نمایش خصوصی FreeMilk: `https://jumbobag-xs2x--preview.freemilk.app`
+- سایت عمومی FreeMilk: `https://jumbobag-xs2x.freemilk.app`
+
+---
+
+## ۰٫۵) در پنل nic.ir (صفحه‌ی NS و Glue) چه چیزی پر کنم؟
+
+### حالت پیشنهادی: NS را به Cloudflare بده (رایگان، و مشکل ریشه حل می‌شود)
+
+1. اول در `cloudflare.com` ثبت‌نام کن → Add site → `memoraai.ir` → پلن **Free**.
+2. Cloudflare دو نیم‌سرور می‌دهد، شبیه: `dana.ns.cloudflare.com` و `rob.ns.cloudflare.com`
+   (اسم‌ها مال خودت است؛ از صفحه‌ی Cloudflare کپی کن).
+3. در همان صفحه‌ی nic.ir که باز کردی:
+
+| ردیف | نام کارگزار (NS) | آی‌پی کارگزار (Glue) |
+|------|------------------|------------------------|
+| شماره ۱ | ns اول Cloudflare (مثلاً `dana.ns.cloudflare.com`) | **خالی** |
+| شماره ۲ | ns دوم Cloudflare (مثلاً `rob.ns.cloudflare.com`) | **خالی** |
+| شماره ۳ | خالی | خالی |
+| شماره ۴ | خالی | خالی |
+
+**Glue لازم نیست**، چون نام نیم‌سرورها زیر `memoraai.ir` نیست؛ Glue فقط وقتی لازم است که
+مثلاً NS را `ns1.memoraai.ir` بگذاری و بخواهی IP همان را هم اعلام کنی. ذخیره کن.
+4. سپس **همه‌ی رکوردها** در Cloudflare ساخته می‌شوند:
+   `TXT @` = مقدار تأیید FreeMilk، `CNAME @` = `jumbobag-xs2x.freemilk.app` (Proxied)،
+   `CNAME www` = `jumbobag-xs2x.freemilk.app` (Proxied)، و `SSL/TLS = Full`.
+5. تا ۲۴ ساعت (معمولاً کمتر از ۲ ساعت) فعال می‌شود.
+
+### حالت جایگزین: همان DNS خود nic.ir را نگه دار
+
+- چهار ردیف NS بالا را **خالی** بگذار و ذخیره کن (یعنی DNS خود nic.ir).
+- در بخش رکوردهای DNS همان پنل:
+  - `CNAME` با نام `www` و مقدار `jumbobag-xs2x.freemilk.app`
+  - برای ریشه (`@`) اگر CNAME قبول نکرد: `A` با IP میزبان FreeMilk (باید از پشتیبانی FreeMilk
+    گرفته شود) یا ریدایرکت `@` به `https://www.memoraai.ir`
+- رکوردهای `MX` و `TXT` فعلی (ایمیل) را پاک نکن.
+
+> ⚠️ اول از همه: در **Project Details** پروژه، دامنه را اضافه کن (`memoraai.ir` و `www.memoraai.ir`)
+> و رکورد تأییدش را بگیر؛ بعد DNS را ست کن. سایت را هم یک بار **Publish** کن تا نسخه‌ی عمومی ساخته شود.
 
 ---
 
@@ -40,7 +98,7 @@
 
 | Type | Name | Content | Proxy |
 |------|------|---------|-------|
-| CNAME | `@` | `SLUG.freemilk.app` | Proxied |
+| CNAME | `@` | `jumbobag-xs2x.freemilk.app` | Proxied |
 | CNAME | `www` | `memoraai.ir` | Proxied |
 | TXT | `@` | مقدار تأیید FreeMilk (از مرحله ۱) | — |
 
@@ -58,14 +116,14 @@
 
 | Type | Host / Name | Value |
 |------|-------------|-------|
-| CNAME | `www` | `SLUG.freemilk.app` |
-| CNAME | `preview` (اختیاری) | `SLUG--preview.freemilk.app` |
+| CNAME | `www` | `jumbobag-xs2x.freemilk.app` |
+| CNAME | `preview` (اختیاری) | `jumbobag-xs2x--preview.freemilk.app` |
 | TXT | `@` | مقدار تأیید FreeMilk |
 
 برای ریشه (`memoraai.ir` بدون www) سه راه هست:
 
 - **الف) اگر پنل «ALIAS / ANAME / CNAME Flattening» دارد** (بعضی پنل‌های ایرانی دارند):
-  `@` → `SLUG.freemilk.app`
+  `@` → `jumbobag-xs2x.freemilk.app`
 - **ب) اگر فقط A Record دارد:** باید IP میزبان را از FreeMilk بگیرید و
   `A @ → IP` بگذارید. این IP ممکن است تغییر کند، پس گزینه‌ی الف بهتر است.
 - **ج) اگر ریدایرکت دارد:** `@` را به `https://www.memoraai.ir` ریدایرکت کنید و سایت را با `www` سرو کنید.
