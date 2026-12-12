@@ -4,12 +4,14 @@
 
 | سایت | آدرس | وضعیت |
 |------|-------|--------|
-| اصلی (GitHub Pages) | `https://golgashtco-collab.github.io/` | تأیید شد، sitemap ثبت شد، برای ۳ صفحه درخواست ایندکس رفت |
-| دوم (FreeMilk) | `https://jumbobag-xs2x.freemilk.app/` | property ساخته شد؛ منتظر **Publish** تا فایل تأیید روی نسخه‌ی عمومی قرار بگیرد |
+| اصلی (GitHub Pages) | `https://golgashtco-collab.github.io/` | تأیید شد، sitemap ثبت شد، برای `/` و `/new.html` و `/used.html` درخواست ایندکس رفت |
+| دوم (FreeMilk) | `https://jumbobag-xs2x.freemilk.app/` | **تأیید شد**، `sitemap-free.xml` ثبت شد، برای `/` و `/new.html` درخواست ایندکس رفت |
 
-- فایل تأیید هر دو property یکی است: `google09de071c3f41eea4.html` (چون هر دو با یک حساب گوگل ساخته شده‌اند).
-- برای هر دامنه، `canonical` با یک اسکریپت کوچک روی همان میزبان تنظیم می‌شود (روی GitHub به GitHub اشاره می‌کند و روی FreeMilk به FreeMilk).
+- فایل تأیید هر دو property یکی است: `google09de071c3f41eea4.html`.
+- برای هر دامنه، `canonical` با یک اسکریپت کوچک روی همان میزبان تنظیم می‌شود (روی GitHub به GitHub و روی FreeMilk به FreeMilk).
 - `sitemap.xml` برای GitHub و `sitemap-free.xml` برای FreeMilk ساخته شد و هر دو در `robots.txt` اعلام شده‌اند.
+- برای `used.html` روی FreeMilk، ثبت درخواست ایندکس دو بار خطای موقت گوگل داد؛ از sitemap ایندکس می‌شود
+  و در فرصت بعد دوباره می‌زنیم.
 
 ## انجام‌شده
 
@@ -19,9 +21,9 @@
 
 ## کار بعدی
 
-1. دکمه‌ی **Project Details → Publish** (نسخه‌ی عمومی FreeMilk را به‌روز می‌کند؛ publish از سمت من فقط پیش‌نمایش خصوصی را عوض می‌کند).
-2. بعد از آن: در Search Console روی property دوم **VERIFY** → **Sitemaps** → `https://jumbobag-xs2x.freemilk.app/sitemap-free.xml`
-   → **URL Inspection** برای صفحه‌ی اصلی → **Request indexing**.
+1. چند روز دیگر در Search Console هر دو property را چک کن: **Pages** (وضعیت ایندکس) و **Sitemaps**.
+2. اگر `used.html` روی FreeMilk در Pages نیامد، یک‌بار دیگر **Request indexing** بزن (خطای قبلی موقت بود).
+3. برای هر دو سایت، محتوای کمی متمایز (قیمت به‌روز، مقاله‌ی اختصاصی) شانس ایندکس‌شدن هر دو را بیشتر می‌کند.
 
 ## نکته
 
