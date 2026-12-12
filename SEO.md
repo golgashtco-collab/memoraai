@@ -10,6 +10,10 @@
 - فایل تأیید هر دو property یکی است: `google09de071c3f41eea4.html`.
 - برای هر دامنه، `canonical` با یک اسکریپت کوچک روی همان میزبان تنظیم می‌شود (روی GitHub به GitHub و روی FreeMilk به FreeMilk).
 - `sitemap.xml` برای GitHub و `sitemap-free.xml` برای FreeMilk ساخته شد و هر دو در `robots.txt` اعلام شده‌اند.
+- `sitemap-index.xml` هم برای GitHub ساخته شد (فهرست sitemap) و در Search Console ثبت شد.
+- وضعیت در Search Console: سایتمپ **FreeMilk** = **Success** و ۵ صفحه شناسایی شد. سایتمپ‌های **GitHub**
+  هنوز «Couldn't fetch» نشان می‌دهند، ولی **TEST LIVE URL** روی همان آدرس جواب «URL is available to Google»
+  می‌دهد؛ یعنی فایل سالم است و گوگل در خواندن بعدی موفق می‌شود (این وضعیت برای دامنه‌های تازه‌ساخته چند ساعت تا چند روز طول می‌کشد).
 - برای `used.html` روی FreeMilk، ثبت درخواست ایندکس دو بار خطای موقت گوگل داد؛ از sitemap ایندکس می‌شود
   و در فرصت بعد دوباره می‌زنیم.
 
