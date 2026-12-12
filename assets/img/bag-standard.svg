@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 380" width="300" height="380" role="img" aria-label="جامبو بگ نو چهارتکه با چهار حلقه بالابر">
+  <defs>
+    <linearGradient id="fabric" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4ecd7"/>
+      <stop offset="0.55" stop-color="#e6dcc0"/>
+      <stop offset="1" stop-color="#d2c6a4"/>
+    </linearGradient>
+    <linearGradient id="fabricDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ddd1b2"/>
+      <stop offset="1" stop-color="#c6b894"/>
+    </linearGradient>
+    <pattern id="weave" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="9" height="9" fill="url(#fabric)"/>
+      <path d="M0 0V9M4.5 0V9" stroke="#bfb190" stroke-width="1.3" opacity="0.45"/>
+    </pattern>
+    <radialGradient id="ground" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#14150f" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#14150f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="150" cy="356" rx="118" ry="20" fill="url(#ground)"/>
+
+  <!-- حلقه‌های بالابر -->
+  <g fill="none" stroke="#c8b993" stroke-width="7" stroke-linecap="round">
+    <path d="M70 128V96a10 10 0 0 1 20 0v32"/>
+    <path d="M210 128V96a10 10 0 0 1 20 0v32"/>
+  </g>
+  <g fill="none" stroke="#e2d7bb" stroke-width="3.2" stroke-linecap="round">
+    <path d="M70 128V96a10 10 0 0 1 20 0v32"/>
+    <path d="M210 128V96a10 10 0 0 1 20 0v32"/>
+  </g>
+
+  <!-- بدنه -->
+  <path d="M62 126h176c5 0 8.4 3.2 9.2 8l11 196c0.7 12-6 18-18 18H60c-12 0-18.7-6-18-18l11-196c0.8-4.8 4.2-4 9-8Z"
+        fill="url(#weave)" stroke="#b9ab88" stroke-width="2.4" transform="translate(0,4)"/>
+
+  <!-- سایه‌ی حجم -->
+  <path d="M62 130h176c5 0 8.4 3.2 9.2 8l11 196c0.7 12-6 18-18 18H60c-12 0-18.7-6-18-18l11-196c0.8-4.8 4.2-4 9-8Z"
+        fill="#14150f" opacity="0.05"/>
+
+  <!-- درپوش/دامن بالای کیسه -->
+  <path d="M62 126h176c5 0 8.4 3.2 9.2 8" fill="none" stroke="#b9ab88" stroke-width="2.2"/>
+  <path d="M58 118h184l-2 12H60l-2-12Z" fill="url(#fabricDark)" stroke="#b3a582" stroke-width="2"/>
+  <path d="M63 126h174" stroke="#8f8464" stroke-width="1.6" stroke-dasharray="5 5"/>
+
+  <!-- تسمه‌های بدنه -->
+  <g stroke="#c2b28c" stroke-width="9" stroke-linecap="butt">
+    <path d="M104 130v192"/>
+    <path d="M196 130v192"/>
+  </g>
+  <g stroke="#ede4cc" stroke-width="4" stroke-linecap="butt">
+    <path d="M104 130v192"/>
+    <path d="M196 130v192"/>
+  </g>
+  <g stroke="#8f8464" stroke-width="1.2" stroke-dasharray="4 5">
+    <path d="M100 136v180"/>
+    <path d="M108 136v180"/>
+    <path d="M192 136v180"/>
+    <path d="M200 136v180"/>
+  </g>
+
+  <!-- درزهای کنار -->
+  <g stroke="#b3a582" stroke-width="1.8" stroke-dasharray="6 5">
+    <path d="M74 140v180"/>
+    <path d="M226 140v180"/>
+  </g>
+
+  <!-- برچسب مشخصات -->
+  <g>
+    <rect x="124" y="196" width="52" height="62" rx="4" fill="#fffdf6" stroke="#b9ab88" stroke-width="1.6"/>
+    <path d="M131 208h38M131 216h30M131 224h34M131 232h22" stroke="#9a8f70" stroke-width="2"/>
+    <path d="M131 246h38" stroke="#cf7413" stroke-width="3"/>
+  </g>
+
+  <!-- کف -->
+  <path d="M56 330h188" stroke="#b9ab88" stroke-width="2.4"/>
+  <path d="M62 336h176" stroke="#8f8464" stroke-width="1.4" stroke-dasharray="5 5"/>
+</svg>

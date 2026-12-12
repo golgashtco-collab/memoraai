@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 380" width="300" height="380" role="img" aria-label="جامبو بگ U-Panel با دهانه قیف‌دار">
+  <defs>
+    <linearGradient id="fabricU" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8eef0"/>
+      <stop offset="0.5" stop-color="#d5dee1"/>
+      <stop offset="1" stop-color="#bcc9cd"/>
+    </linearGradient>
+    <pattern id="weaveU" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="9" height="9" fill="url(#fabricU)"/>
+      <path d="M0 0V9M4.5 0V9" stroke="#a6b6bb" stroke-width="1.3" opacity="0.5"/>
+    </pattern>
+    <radialGradient id="groundU" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#14150f" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#14150f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="150" cy="356" rx="118" ry="20" fill="url(#groundU)"/>
+
+  <!-- حلقه‌ها -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M74 132V98a9 9 0 0 1 18 0v34" stroke="#9fb0b5" stroke-width="7"/>
+    <path d="M208 132V98a9 9 0 0 1 18 0v34" stroke="#9fb0b5" stroke-width="7"/>
+    <path d="M74 132V98a9 9 0 0 1 18 0v34" stroke="#dbe4e7" stroke-width="3"/>
+    <path d="M208 132V98a9 9 0 0 1 18 0v34" stroke="#dbe4e7" stroke-width="3"/>
+  </g>
+
+  <!-- بدنه -->
+  <path d="M60 132h180c5.5 0 9 3.4 9.6 8.6l10.4 190c0.6 11.4-6 17.4-17.4 17.4H57.4C46 348 39.4 342 40 330.6l10.4-190C51 135.4 54.5 132 60 132Z"
+        fill="url(#weaveU)" stroke="#9fb0b5" stroke-width="2.4"/>
+
+  <!-- پنل U: خطوط درز عمودی -->
+  <g stroke="#93a5aa" stroke-width="1.8" stroke-dasharray="6 5">
+    <path d="M92 140v196"/>
+    <path d="M208 140v196"/>
+  </g>
+  <path d="M92 140v196M208 140v196" stroke="#c8d4d7" stroke-width="1" opacity=".8"/>
+
+  <!-- قیف بالای کیسه -->
+  <path d="M60 132h180l-10-46a6 6 0 0 0-6-4H76a6 6 0 0 0-6 4l-10 46Z" fill="#eef3f4" stroke="#9fb0b5" stroke-width="2.2"/>
+  <path d="M77 86h146l7 34H70l7-34Z" fill="none" stroke="#a8b8bc" stroke-width="1.6" stroke-dasharray="5 5"/>
+  <ellipse cx="150" cy="86" rx="70" ry="10" fill="#dde6e8" stroke="#9fb0b5" stroke-width="2"/>
+  <ellipse cx="150" cy="86" rx="54" ry="6.5" fill="#f7fafb" stroke="#b6c5c9" stroke-width="1.4"/>
+
+  <!-- تسمه‌های گوشه -->
+  <g stroke="#a9b9be" stroke-width="8" stroke-linecap="butt">
+    <path d="M66 136v190"/>
+    <path d="M234 136v190"/>
+  </g>
+  <g stroke="#e7eef0" stroke-width="3.4" stroke-linecap="butt">
+    <path d="M66 136v190"/>
+    <path d="M234 136v190"/>
+  </g>
+
+  <!-- کف -->
+  <path d="M54 330h192" stroke="#9fb0b5" stroke-width="2.4"/>
+  <path d="M60 336h180" stroke="#8a9ba0" stroke-width="1.4" stroke-dasharray="5 5"/>
+
+  <!-- برچسب -->
+  <g>
+    <rect x="128" y="200" width="46" height="54" rx="4" fill="#fffdf6" stroke="#9fb0b5" stroke-width="1.5"/>
+    <path d="M134 212h34M134 220h26M134 228h30" stroke="#93a5aa" stroke-width="2"/>
+    <path d="M134 242h34" stroke="#1b4b3a" stroke-width="3"/>
+  </g>
+</svg>

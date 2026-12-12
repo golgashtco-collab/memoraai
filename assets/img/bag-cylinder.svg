@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 380" width="300" height="380" role="img" aria-label="جامبو بگ سیلندری با تخلیه‌ی کف">
+  <defs>
+    <linearGradient id="fabricC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#cfc4a4"/>
+      <stop offset="0.22" stop-color="#eee5ce"/>
+      <stop offset="0.62" stop-color="#e2d7bb"/>
+      <stop offset="1" stop-color="#b9ac8b"/>
+    </linearGradient>
+    <pattern id="weaveC" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="url(#fabricC)"/>
+      <path d="M0 0V8M4 0V8" stroke="#b3a582" stroke-width="1.2" opacity="0.4"/>
+    </pattern>
+    <radialGradient id="groundC" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#14150f" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#14150f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="150" cy="356" rx="112" ry="19" fill="url(#groundC)"/>
+
+  <!-- حلقه‌ها -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M78 130V96a9 9 0 0 1 18 0v34" stroke="#b9a97f" stroke-width="7"/>
+    <path d="M204 130V96a9 9 0 0 1 18 0v34" stroke="#b9a97f" stroke-width="7"/>
+    <path d="M78 130V96a9 9 0 0 1 18 0v34" stroke="#ece2c8" stroke-width="3"/>
+    <path d="M204 130V96a9 9 0 0 1 18 0v34" stroke="#ece2c8" stroke-width="3"/>
+  </g>
+
+  <!-- بدنه‌ی سیلندری -->
+  <path d="M72 130h156c7 0 11.6 4.6 12.2 11l8.4 176c0.6 12.4-6.4 19-18.8 19H70.2c-12.4 0-19.4-6.6-18.8-19l8.4-176c0.6-6.4 5.2-11 12.2-11Z"
+        fill="url(#weaveC)" stroke="#b3a582" stroke-width="2.4"/>
+
+  <!-- قوس حجم -->
+  <path d="M84 132c14 8 20 60 16 196" fill="none" stroke="#b3a582" stroke-width="1.4" opacity=".55"/>
+  <path d="M216 132c-14 8-20 60-16 196" fill="none" stroke="#b3a582" stroke-width="1.4" opacity=".55"/>
+
+  <!-- دامن بالای کیسه (فیلینگ) -->
+  <path d="M68 118h164l-4 14H72l-4-14Z" fill="#ddd1b0" stroke="#b3a582" stroke-width="2"/>
+  <path d="M74 132h152" stroke="#8f8464" stroke-width="1.6" stroke-dasharray="5 5"/>
+
+  <!-- تسمه‌های چهارگوش -->
+  <g stroke="#c2b28c" stroke-width="9" stroke-linecap="butt">
+    <path d="M112 134v190"/>
+    <path d="M188 134v190"/>
+  </g>
+  <g stroke="#eee5cd" stroke-width="4" stroke-linecap="butt">
+    <path d="M112 134v190"/>
+    <path d="M188 134v190"/>
+  </g>
+  <g stroke="#8f8464" stroke-width="1.2" stroke-dasharray="4 5">
+    <path d="M108 140v178"/>
+    <path d="M116 140v178"/>
+    <path d="M184 140v178"/>
+    <path d="M192 140v178"/>
+  </g>
+
+  <!-- شیر تخلیه‌ی کف -->
+  <path d="M126 332h48l-6 14h-36l-6-14Z" fill="#e8ddc2" stroke="#a99c78" stroke-width="2"/>
+  <path d="M118 334h64" stroke="#a99c78" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- کف -->
+  <path d="M62 330h176" stroke="#b3a582" stroke-width="2.2"/>
+
+  <!-- برچسب -->
+  <g>
+    <rect x="126" y="196" width="48" height="58" rx="4" fill="#fffdf6" stroke="#b3a582" stroke-width="1.5"/>
+    <path d="M132 208h36M132 216h28M132 224h32" stroke="#9a8f70" stroke-width="2"/>
+    <path d="M132 238h36" stroke="#cf7413" stroke-width="3"/>
+  </g>
+</svg>
