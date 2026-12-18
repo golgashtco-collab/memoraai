@@ -51,6 +51,7 @@
 - `jumbo-bag-chist.html` در URL Inspection تست شد: «URL is available to Google» و Breadcrumb معتبر. «Request indexing» زده شد. برای سه مقاله‌ی دیگر گوگل موقتاً خطای «Something went wrong» داد؛ فردا دوباره زده می‌شود (از sitemap هم خوانده می‌شوند).
 - **Product snippet در صفحه‌ی اصلی نامعتبر بود** (Offer بدون قیمت). با `AggregateOffer` و بازه‌ی قیمت (۸۵۰٬۰۰۰ تا ۲٬۵۰۰٬۰۰۰ تومان) جایگزین شد تا دوباره واجد شرایط نتایج محصول باشد.
 - صفحات ایندکس‌شده تا این لحظه: ۳ صفحه؛ ۳ صفحه در صف «Crawled - currently not indexed». مقالات جدید هنوز برای گوگل ناشناخته‌اند و باید چند روز صبر کرد.
+- کپی عمومی FreeMilk (`jumbobag-xs2x.freemilk.app`) هنوز بیلد قبلی است و مقالات جدید را ندارد؛ تا زمانی که **Project Details → Publish** زده نشود، فقط پیش‌نمایش خصوصی نسخه‌ی جدید را دارد.
 
 ## کارهای بعدی سئو (برای رتبه گرفتن)
 
