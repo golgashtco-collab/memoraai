@@ -675,6 +675,26 @@ textarea { min-height: 110px; resize: vertical; }
 .prose h2 { margin-top: 2rem; }
 .prose h3 { margin-top: 1.4rem; }
 .prose > *:first-child { margin-top: 0; }
+.prose ol { margin: 0 0 1em; padding-inline-start: 1.3em; color: var(--ink-2); }
+.prose details {
+  background: var(--card);
+  border: 1px solid var(--line-2);
+  border-radius: var(--radius-sm);
+  padding: 0.2rem 1.1rem;
+  margin-bottom: 0.55rem;
+  box-shadow: var(--shadow);
+}
+.prose summary {
+  cursor: pointer;
+  padding-block: 0.8rem;
+  font-weight: 500;
+  color: var(--ink);
+  list-style: none;
+}
+.prose summary::-webkit-details-marker { display: none; }
+.prose summary::before { content: "+ "; color: var(--brand); font-weight: 700; }
+.prose details[open] summary::before { content: "− "; }
+.prose details p { font-size: 0.9rem; padding-bottom: 0.5rem; margin: 0; }
 
 /* ---------- صفحه‌ی داخلی ---------- */
 .page-head {
