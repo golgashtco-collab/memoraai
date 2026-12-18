@@ -44,6 +44,14 @@
 - `sitemap.xml` و `sitemap-free.xml` هر دو ۱۰ آدرس دارند و `lastmod` به 2026-12-18 به‌روز شد.
 - بخش «راهنمای خرید» در صفحه‌ی اصلی و لینک مقالات در فوتر همه‌ی صفحات اضافه شد (لینک‌سازی داخلی).
 
+## نتیجه‌ی اجرای محتوای جدید (2026-12-19)
+
+- تغییرات روی هر دو ریموت push شد: `origin` (`memoraai`) و `pages` (مخزن `golgashtco-collab.github.io`). انتشار GitHub Pages از کانیت `e88f58a`/`6f499d1` انجام شد و هر چهار مقاله روی `https://golgashtco-collab.github.io/` پاسخ ۲۰۰ می‌دهند.
+- `sitemap.xml` دوباره در Search Console ثبت شد (پیام «Sitemap submitted successfully») و هر ۱۰ آدرس در آن است. وضعیت سایتمپ‌های گیت‌هاب هنوز «Couldn't fetch» است ولی Live Test جواب «URL is available to Google» می‌دهد.
+- `jumbo-bag-chist.html` در URL Inspection تست شد: «URL is available to Google» و Breadcrumb معتبر. «Request indexing» زده شد. برای سه مقاله‌ی دیگر گوگل موقتاً خطای «Something went wrong» داد؛ فردا دوباره زده می‌شود (از sitemap هم خوانده می‌شوند).
+- **Product snippet در صفحه‌ی اصلی نامعتبر بود** (Offer بدون قیمت). با `AggregateOffer` و بازه‌ی قیمت (۸۵۰٬۰۰۰ تا ۲٬۵۰۰٬۰۰۰ تومان) جایگزین شد تا دوباره واجد شرایط نتایج محصول باشد.
+- صفحات ایندکس‌شده تا این لحظه: ۳ صفحه؛ ۳ صفحه در صف «Crawled - currently not indexed». مقالات جدید هنوز برای گوگل ناشناخته‌اند و باید چند روز صبر کرد.
+
 ## کارهای بعدی سئو (برای رتبه گرفتن)
 
 1. **لینک خارجی:** نام کسب‌وکار در چند دایرکتوری فارسی (ایران تجارت، نیاز روز، دیوار، گوگل بیزینس پروفایل) با آدرس سایت ثبت شود.
