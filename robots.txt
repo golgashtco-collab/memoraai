@@ -1,5 +1,9 @@
 User-agent: *
 Allow: /
 
+# فایل‌های تأیید و کلید که ارزش ایندکس ندارند
+Disallow: /google09de071c3f41eea4.html
+Disallow: /8f3c1d9a7b2e4f6c5a1b3d7e9f2c4a68.txt
+
 Sitemap: https://golgashtco-collab.github.io/sitemap.xml
 Sitemap: https://jumbobag-xs2x.freemilk.app/sitemap-free.xml

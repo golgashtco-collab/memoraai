@@ -29,22 +29,52 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "LocalBusiness",
+      "@type": ["LocalBusiness", "Organization"],
       "@id": "https://golgashtco-collab.github.io/#business",
       "name": "جامبو بگ ممورا",
       "alternateName": "Memora Jumbo Bag",
       "description": "تأمین‌کننده جامبو بگ (FIBC) نو و دست دوم برای صنایع معدنی، سیمان، کشاورزی و غذایی.",
       "url": "https://golgashtco-collab.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://golgashtco-collab.github.io/assets/img/logo.svg"
+      },
+      "image": "https://golgashtco-collab.github.io/assets/img/bag-standard.svg",
       "telephone": "+989107426073",
       "email": "info@memoraai.ir",
-      "priceRange": "$$",
-      "areaServed": "IR",
+      "priceRange": "از ۸۵۰٬۰۰۰ تومان",
+      "currenciesAccepted": "IRR",
+      "paymentAccepted": "نقدی، کارت به کارت، انتقال بانکی",
+      "areaServed": { "@type": "Country", "name": "Iran" },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "تهران",
+        "addressRegion": "تهران",
         "addressCountry": "IR"
       },
-      "openingHours": "Sa-Th 08:30-19:00"
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+          "opens": "08:30",
+          "closes": "19:00"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+989107426073",
+        "contactType": "sales",
+        "areaServed": "IR",
+        "availableLanguage": "fa"
+      },
+      "knowsAbout": [
+        "جامبو بگ",
+        "بیگ بگ",
+        "FIBC",
+        "کیسه بسته‌بندی صنعتی",
+        "جامبو بگ دست دوم",
+        "ISO 21898"
+      ]
     },
     {
       "@type": "WebSite",
@@ -121,7 +151,7 @@
       <a href="new.html">جامبو بگ نو</a>
       <a href="used.html">دست دوم</a>
       <a href="specs.html">مشخصات فنی</a>
-      <a href="about.html">درباره ما</a>
+      <a href="rahnama.html">راهنما</a>
       <a href="contact.html">تماس و سفارش</a>
     </nav>
 
@@ -243,7 +273,7 @@
         <article class="product reveal">
           <div class="product-media">
             <span class="product-tag">نو</span>
-            <img src="assets/img/bag-standard.svg" alt="جامبو بگ یک تنی چهارتکه ۹۰×۹۰×۱۱۰" width="170" height="215">
+            <img src="assets/img/bag-standard.svg" alt="جامبو بگ یک تنی چهارتکه ۹۰×۹۰×۱۱۰" width="170" height="215" loading="lazy" decoding="async">
           </div>
           <div class="product-body">
             <h3>جامبو بگ یک تنی چهارتکه</h3>
@@ -263,7 +293,7 @@
         <article class="product reveal">
           <div class="product-media">
             <span class="product-tag">نو</span>
-            <img src="assets/img/bag-upanel.svg" alt="جامبو بگ یک و نیم تنی U-Panel ۹۵×۹۵×۱۱۵" width="170" height="215">
+            <img src="assets/img/bag-upanel.svg" alt="جامبو بگ یک و نیم تنی U-Panel ۹۵×۹۵×۱۱۵" width="170" height="215" loading="lazy" decoding="async">
           </div>
           <div class="product-body">
             <h3>جامبو بگ ۱٫۵ تنی U-Panel</h3>
@@ -283,7 +313,7 @@
         <article class="product reveal">
           <div class="product-media">
             <span class="product-tag">نو</span>
-            <img src="assets/img/bag-cylinder.svg" alt="جامبو بگ دو تنی سیلندری با شیر تخلیه ۱۰۵×۱۰۵×۱۳۰" width="170" height="215">
+            <img src="assets/img/bag-cylinder.svg" alt="جامبو بگ دو تنی سیلندری با شیر تخلیه ۱۰۵×۱۰۵×۱۳۰" width="170" height="215" loading="lazy" decoding="async">
           </div>
           <div class="product-body">
             <h3>جامبو بگ دو تنی سیلندری</h3>
@@ -303,7 +333,7 @@
         <article class="product reveal">
           <div class="product-media">
             <span class="product-tag product-tag--used">دست دوم</span>
-            <img src="assets/img/bag-used.svg" alt="جامبو بگ دست دوم درجه یک بازرسی‌شده" width="170" height="215">
+            <img src="assets/img/bag-used.svg" alt="جامبو بگ دست دوم درجه یک بازرسی‌شده" width="170" height="215" loading="lazy" decoding="async">
           </div>
           <div class="product-body">
             <h3>جامبو بگ دست دوم درجه ۱</h3>
@@ -590,11 +620,15 @@
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">راهنمای خرید</span>
-        <h2>قبل از خرید، این چهار مطلب را بخوانید</h2>
+        <h2>قبل از خرید، این پنج مطلب را بخوانید</h2>
         <p>هر آنچه برای انتخاب نوع، ابعاد و قیمت جامبو بگ لازم است — به زبان ساده و بر اساس تجربه‌ی انبار.</p>
       </div>
 
       <div class="grid grid--2">
+        <a class="card reveal" href="rahnama.html">
+          <h3>راهنمای خرید جامبو بگ</h3>
+          <p>پنج تصمیمی که قبل از سفارش باید بگیرید: نوع، ابعاد، گرماژ، دهانه و تعداد — با جدول انتخاب سریع.</p>
+        </a>
         <a class="card reveal" href="jumbo-bag-chist.html">
           <h3>جامبو بگ چیست؟ راهنمای کامل FIBC</h3>
           <p>تعریف، اجزا، ابعاد و ظرفیت، چهار نوع بافت و اینکه برای هر صنعت کدام نوع مناسب است.</p>
@@ -661,6 +695,7 @@
     <div>
       <h4>راهنما</h4>
       <ul>
+        <li><a href="rahnama.html">راهنمای خرید جامبو بگ</a></li>
         <li><a href="jumbo-bag-chist.html">جامبو بگ چیست؟</a></li>
         <li><a href="qeymat-jumbo-bag.html">قیمت جامبو بگ</a></li>
         <li><a href="jumbo-bag-dast-dovom.html">تفاوت نو و دست دوم</a></li>
@@ -682,7 +717,7 @@
   </div>
 
   <div class="wrap footer-bottom">
-    <span>© ۱۴۰۴ <span data-site="brand">جامبو بگ ممورا</span> — همه‌ی حقوق محفوظ است.</span>
+    <span>© ۱۴۰۵ <span data-site="brand">جامبو بگ ممورا</span> — همه‌ی حقوق محفوظ است.</span>
     <span>جامبو بگ نو • جامبو بگ دست دوم • بیگ بگ صادراتی</span>
   </div>
 </footer>

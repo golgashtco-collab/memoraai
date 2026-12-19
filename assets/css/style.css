@@ -794,6 +794,22 @@ textarea { min-height: 110px; resize: vertical; }
 /* ---------- نوار تماس موبایل ---------- */
 .mobile-bar { display: none; }
 
+/* ---------- پرش درون‌صفحه‌ای با هدر چسبیده ---------- */
+:target { scroll-margin-top: calc(var(--header-h) + 16px); }
+[id] { scroll-margin-top: calc(var(--header-h) + 16px); }
+
+/* ---------- فوکوس قابل‌دیدن (دسترس‌پذیری) ---------- */
+a:focus-visible, button:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--brand-2);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* ---------- متن مقاله: لینک‌های متمایز ---------- */
+.prose a { color: var(--brand); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.prose a:hover { color: var(--brand-2); }
+
 @media (max-width: 720px) {
   body { font-size: 15px; padding-block-end: 74px; }
   .mobile-bar {

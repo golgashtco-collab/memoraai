@@ -65,7 +65,7 @@
     });
 
     var year = el("[data-year]");
-    if (year) year.textContent = "۱۴۰۴";
+    if (year) year.textContent = "۱۴۰۵";
   }
 
   /* ---------- منوی موبایل ---------- */
